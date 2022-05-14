@@ -1,5 +1,7 @@
 Welcome to the OpenSourceSmartGlasses wiki! We're still organising things here, but this is our plan and docs for now.
 
+If you want to jump ahead to what we're currently working on, go straight to: [v0.3 Project Doc](https://github.com/CaydenPierce/OpenSourceSmartGlasses/wiki/v0.3-Project-Doc)
+
 # OSSG - Open Source Smart Glasses
 
 1. All day wearability. There is a difference between something that you could wear and something that you will wear. We are laser focused on building a form factor that users (us) will enjoy wearing from the start in terms of comfort, shape, size, weight, and aesthetics.
