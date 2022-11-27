@@ -3,12 +3,13 @@
     - [ ] add I2S breakout to board
     - [ ] assess power usage and increse efficiency
 - [ ] firmware
-    - [x] Displays search engine results
+    - [x] Displays search engine results (demo usage)
     - [x] Mic + Display simultaneously (I2S mic on I2S channel 1, display on I2S channel 0)
     - [ ] Receive images + render using LVGL
     - [ ] Update to transmit data over Bluetooth
     - [ ] Fix memory leak on data received (probably with cJSON)
     - [ ] App support, refactor codebase with apps in mind (reference InfiniTime repo) 
+    - [ ] Support OTA updates (may need to reduce flash usage)
 - [ ] mechanical
     - [ ] test out current cad model - wear around with lenses
     - [ ] make battery cavities + battery wire hole in cad model
