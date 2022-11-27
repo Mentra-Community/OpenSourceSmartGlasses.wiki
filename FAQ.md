@@ -27,7 +27,7 @@ Size, power consumption, availability, cost, etc are all issues that come with a
 
 You're out of luck for the time being. Fortunately, if your issue is purely hotspot-related, Bluetooth support is on the roadmap.
 
-As for iOS, that is a whole beast of a task that would require rewriting the WearableIntelligenceSystem and is low priority. That said, if you have experience in a cross-platform app framework - like Flutter/Xamarin/etc - this could be an awesome way to contribute!
+As for iOS, that is a whole beast of a task that would require rewriting the WearableIntelligenceSystem. If you have experience in a cross-platform app framework - like Flutter/Xamarin/etc - this could be an awesome way to contribute!
 
 ## What display is (currently) being used
 
