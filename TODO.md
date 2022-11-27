@@ -1,0 +1,24 @@
+- [ ] electronics
+    - [ ] add PSRAM to board
+    - [ ] add I2S breakout to board
+    - [ ] assess power usage and increse efficiency
+- [ ] firmware
+    - [ ] test board with I2S mics on I2S channel 1 and display on I2S channel 0
+    - [ ] get images rendering in Lovyan/LVGL
+- [ ] mechanical
+    - [ ] test out current cad model - wear around with lenses
+    - [ ] make battery cavities + battery wire hole in cad model
+    - [ ] make hole for external microphone in CAD model
+    - [ ] slim down top bar/top rims of front frame
+    - [ ] display version - make arms bigger to accomodate 14.5mm wide driver board
+- [ ] get microsoft for startups or aws activate
+    - [ ] use aws activate or move from AWS to azure for startups
+- [ ] add saving of transcripts to mongo database with user id
+- [ ] software
+    - [ ] fix WIS + MCU so that transcripts show up live again and we don't return intermediate transcripts over Wifi many times per second - larger packets or some buffer changes
+    - [ ] contextual search
+        - [ ] change to take last n words instead of just current transcript in api ping
+        - [ ] add word definition functionality for low-frequency words
+        - [ ] add creating of users with web frontend
+        - [ ] add location/map functionality with NER and maps API
+- [ ] changing WIS and OSSG to use only blutooth for all communications (low priority)
