@@ -2,7 +2,7 @@
 
 ## What is the current status of the project?
 
-Here is a link to our todo list / roadmap: (to be inserted)
+Here is a link to our [todo list / roadmap](https://github.com/CaydenPierce/OpenSourceSmartGlasses/wiki/TODO)
 
 ## What is the current hardware setup?
 
