@@ -11,6 +11,14 @@ Here is a link to our todo list / roadmap: (to be inserted)
 * I2s microphone
 * Android phone running the WearableIntelligenceSystem app
 
+#### What OS will the glasses run?
+
+Because we're currently using an ESP32 (and will likely stick with microcontrollers going forward), FreeRTOS. 
+
+##### What does FreeRTOS mean for app support?
+
+This is something we still need to figure out, but realistically, we'll either mimic what other microcontroller-based smart devices do for apps (PineTime, etc) or implement something more basic.
+
 #### Why an ESP32, and not an Android-based SoC (or other applications processor)?
 
 Size, power consumption, availability, cost, etc are all issues that come with application processors, when all we really need from a client (the glasses) is a display, microphone, and wireless communication with the head unit (Android device).
