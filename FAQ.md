@@ -2,7 +2,7 @@
 
 ## What is the current status of the project?
 
-Here is a link to our [todo list / roadmap](https://github.com/CaydenPierce/OpenSourceSmartGlasses/wiki/TODO)
+Here is a link to our [todo list](https://github.com/CaydenPierce/OpenSourceSmartGlasses/wiki/TODO).
 
 ## What is the current hardware setup?
 
@@ -15,13 +15,19 @@ Here is a link to our [todo list / roadmap](https://github.com/CaydenPierce/Open
 
 Because we're currently using an ESP32 (and will likely stick with microcontrollers going forward), FreeRTOS. 
 
-##### What does FreeRTOS mean for app support?
+#### What does FreeRTOS mean for app support?
 
 This is something we still need to figure out, but realistically, we'll either mimic what other microcontroller-based smart devices do for apps (PineTime, etc) or implement something more basic.
 
 #### Why an ESP32, and not an Android-based SoC (or other applications processor)?
 
-Size, power consumption, availability, cost, etc are all issues that come with application processors, when all we really need from a client (the glasses) is a display, microphone, and wireless communication with the head unit (Android device).
+Size, power consumption, availability, cost, etc are all issues that come with application processors when all we really need from a client (the glasses) is a display, microphone, and wireless communication with the head unit (Android device).
+
+## What if you don't have an Android device (and/or the ability to open a hotspot)?
+
+You're out of luck for the time being. Fortunately, if your issue is purely hotspot-related, Bluetooth support is on the roadmap.
+
+As for iOS, that is a whole beast of a task that would require rewriting the WearableIntelligenceSystem and is low priority. That said, if you have experience in a cross-platform app framework - like Flutter/Xamarin/etc - this could be an awesome way to contribute!
 
 ## What display is (currently) being used
 
