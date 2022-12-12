@@ -5,6 +5,9 @@
 - [ ] firmware
     - [x] Displays search engine results (demo usage)
     - [x] Mic + Display simultaneously (I2S mic on I2S channel 1, display on I2S channel 0)
+    - [x] Contextual search
+    - [x] Live language translation
+    - [x] Live captioning (native language)
     - [ ] Receive images + render using LVGL
     - [ ] Update to transmit data over Bluetooth
     - [ ] Fix memory leak on data received (probably with cJSON)
