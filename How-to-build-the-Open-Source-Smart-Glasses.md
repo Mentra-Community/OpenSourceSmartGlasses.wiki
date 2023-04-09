@@ -16,4 +16,6 @@ This will be split into the following sections:
 
 ## Electronics
 
+[OSSG parts list](https://teamopensmartglasses.com/links-and-resources/)
+
 TODO
