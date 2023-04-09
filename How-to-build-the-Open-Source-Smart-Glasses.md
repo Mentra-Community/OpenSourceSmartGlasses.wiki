@@ -16,6 +16,8 @@ This will be split into the following sections:
 
 ## Electronics
 
-[OSSG parts list](https://teamopensmartglasses.com/links-and-resources/)
+1. Read our [FAQ page](https://github.com/TeamOpenSmartGlasses/OpenSourceSmartGlasses/wiki/FAQ) to make sure you understand what display hardware is required
 
-TODO
+2. Board parts from [OSSG parts list](https://teamopensmartglasses.com/links-and-resources/)
+
+3. This section is TODO
