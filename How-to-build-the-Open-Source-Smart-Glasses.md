@@ -1,5 +1,7 @@
 # Build Guide for the Open Source Smart Glasses V1
 
+Here, we explain how to built the OSSG v1. There is also more links and info on the [TeamOpenSmartGlasses website](https://teamopensmartglasses.com/links-and-resources/).
+
 * Firmware (runs on ESP32)
 * Mechanical (3D printed frames)
 * Electronics (Ordering PCB + soldering components)
