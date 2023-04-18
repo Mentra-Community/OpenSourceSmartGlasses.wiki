@@ -24,4 +24,6 @@ To build the frames, [flow the relevant README for the latest release branch](ht
 
 4. Have the boards assembled, or assemble the boards yourself.
 
-5. Use VSCode and PlatformIO to flash the firmware onto the boards.
+5. Unsolder the JST header from the display driver, and solder wires directly to the display power and display signals on the OSSG boards. Use this display: https://www.sz-sonicom.com/productinfo/689881.html
+
+6. Use VSCode and PlatformIO to flash the firmware onto the boards.
